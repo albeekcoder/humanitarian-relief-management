@@ -1,0 +1,24 @@
+# أسرار وبيئة
+.env
+.env.*
+!.env.example
+
+# نسخ احتياطية وتصديرات
+*.backup.json
+hrm-demo-backup.json
+backups/
+
+# نظام التشغيل والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# أدوات محلية
+node_modules/
+npm-debug.log*
+dist/
+.cache/
+tmp/
+*.log

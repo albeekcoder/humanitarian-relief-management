@@ -1,0 +1,22 @@
+{
+  "name": "نظام إدارة المساعدات الإنسانية — نسخة تجريبية",
+  "short_name": "إدارة المساعدات",
+  "description": "نسخة تجريبية (Demo) لنظام إدارة المساعدات الإنسانية: مستفيدون، مناطق، مخزون، حملات، تسليم، شكاوى وتقارير. بيانات وهمية بالكامل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef3f8",
+  "theme_color": "#0b5394",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "./icons/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المستفيدون", "short_name": "المستفيدون", "url": "./#/beneficiaries" },
+    { "name": "تسجيل استلام", "short_name": "تسليم", "url": "./#/deliveries" },
+    { "name": "المخزون", "short_name": "المخزون", "url": "./#/inventory" }
+  ]
+}

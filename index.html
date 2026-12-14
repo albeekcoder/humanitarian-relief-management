@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>نظام إدارة المساعدات الإنسانية — نسخة تجريبية</title>
+  <meta name="description" content="نسخة تجريبية (Demo) لنظام إدارة المساعدات الإنسانية: مستفيدون، مناطق، مخزون، حملات، تسليم، شكاوى وتقارير. بيانات وهمية بالكامل ولا تمثل سجلات إغاثة حقيقية." />
+  <meta name="theme-color" content="#0b5394" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <div id="root">
+    <div class="boot" role="status" aria-live="polite">
+      <div class="boot-mark">HRM</div>
+      <p>جارٍ تحميل النظام التجريبي…</p>
+      <p class="boot-sub">إدارة المساعدات الإنسانية — Demo</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="boot">
+      <div class="boot-mark">HRM</div>
+      <p>هذه النسخة التجريبية تحتاج تشغيل JavaScript في المتصفح.</p>
+      <p class="boot-sub">Demo build — JavaScript is required.</p>
+    </div>
+  </noscript>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/htm@3.1.1/dist/htm.umd.js" crossorigin></script>
+  <script src="./js/data.js"></script>
+  <script src="./js/store.js"></script>
+  <script src="./js/relief-app.js"></script>
+  <script src="./js/views-crud.js"></script>
+  <script src="./js/views-ops.js"></script>
+  <script>
+    // إن فشل تحميل المكتبات من الشبكة نعرض رسالة واضحة بدل شاشة فارغة.
+    setTimeout(function () {
+      var root = document.getElementById('root');
+      if (!root || root.getAttribute('data-mounted') === '1') return;
+      if (window.React && window.htm) return;
+      root.innerHTML =
+        '<div class="boot"><div class="boot-mark">HRM</div>' +
+        '<p>لم تكتمل تحميل مكتبات الواجهة (React/htm) من الشبكة.</p>' +
+        '<p class="boot-sub">تحتاج هذه النسخة التجريبية اتصالًا بالإنترنت في أول تحميل فقط.</p></div>';
+    }, 9000);
+  </script>
+</body>
+</html>
